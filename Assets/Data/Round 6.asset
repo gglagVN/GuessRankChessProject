@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10ae7dd7bb7e4864e8741db610c57a34, type: 3}
+  m_Name: Round 6
+  m_EditorClassIdentifier: 
+  playerName: null
+  correctElo: 2200
+  pgn: 1. e4 e5 2. Nf3 d6 3. Bc4 Nd7 4. O-O c6 5. Bb3 Be7 6. c3 Ngf6 7. d3 O-O 8.
+    Re1 Nc5 9. Bc2 Bg4 10. Nbd2 Re8 11. Nf1 Ne6 12. h3 Bxf3 13. Qxf3 g6 14. Ng3 Bf8
+    15. a3 a5 16. Bd2 a4 17. Rad1 Bg7 18. Bb1 Qc7 19. Ba2 Qb6 20. Bc1 Rad8 21. Re2
+    c5 22. Bc4 Qc6 23. Nf1 b5 24. Ba2 Nh5 25. g3 Rf8 26. Ne3 Nc7 27. Kh2 Kh8 28.
+    Nd5 f5 29. exf5 Rxf5 30. Qg2 Nxd5 31. Bxd5 Qe8 32. Be4 Rf8 33. Bg5 Bf6 34. Bh6
+    Bg7 35. Bg5 Bf6 36. Bc1 Rb8 37. g4 Nf4 38. Bxf4 exf4 39. Bf3 Qd8 40. Re6 b4 41.
+    cxb4 cxb4 42. Rc1 bxa3 43. bxa3 Qd7 44. Re4 d5 45. Ree1 Rfd8 46. Rc5 Rb5 47.
+    Rec1 Rxc5 48. Rxc5 Qe7 49. Rxd5 Rxd5 50. Bxd5 Qxa3 51. Qe4 Qe7 52. Qxa4 Kg7 53.
+    Be4 Qc5 54. Kg2 Bh4 55. Qa2 Kh6 56. Qe2 Qd4 57. Qf3 Kg5 58. Bc6 Kh6 59. Bb5 Kg5
+    60. Bc4 Kh6 61. Bb5 Kg5 62. Be8 Kh6 63. Bf7 Kg7 64. Bc4 Kh6 65. Qe2 Qc5 66. Kf3
+    Qd4 67. Kg2 Qc5 68. Qf3 Qd4

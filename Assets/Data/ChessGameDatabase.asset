@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c4832ae188b6ec46a04e0b8b609a05d, type: 3}
+  m_Name: ChessGameDatabase
+  m_EditorClassIdentifier: 
+  games:
+  - {fileID: 11400000, guid: 158c75ef8bc5ee54eb550dc95ba2294f, type: 2}
+  - {fileID: 11400000, guid: dd06a09d5df066640849967731819e7d, type: 2}
+  - {fileID: 11400000, guid: 8186089b9f9b2a94893a2159ddf829e5, type: 2}
+  - {fileID: 11400000, guid: dde906141fad0a949b4ed5d85ff889b0, type: 2}
+  - {fileID: 11400000, guid: f49ae77847e8f8c45b538b543bea2259, type: 2}
+  - {fileID: 11400000, guid: e7e44711a23cf15479fb9d64fc1958b6, type: 2}
+  - {fileID: 11400000, guid: bf9f27dc5746d1346849cb81cbc3e73c, type: 2}
